@@ -1,0 +1,5 @@
+bash
+git remote add origin https://github.com/ВАШ_ЛОГИН/informatics-guide.git
+git remote -v
+git push -u origin main
+git push origin feature/self-check
